@@ -152,7 +152,7 @@ class StringConst {
 
   /// Professional Career
   /// Freelance DevSecOps (newest)
-  static const String EXPERIENCE_5_TIME = "Oct 2024 - Present";
+  static const String EXPERIENCE_5_TIME = "Sep 2025 - Present";
   static const String EXPERIENCE_5_TITLE = "Platform Engineer & Software Architect (Freelance)";
   static const String EXPERIENCE_5_URL = "";
   static const String EXPERIENCE_5_SUBTITLE =
@@ -173,7 +173,7 @@ class StringConst {
   static const String EXPERIENCE_5_BULLET_POINT_4 =
       "I developed an LLM-powered automation service (FastAPI, RAG) for intent-based email "
       "processing; increased throughput by 80% while maintaining a 95% accuracy rate, saving an "
-      "estimated 8 man-hours per week in manual triage.";
+      "estimated 4 working hours per week for each caterer using it.";
   static const String EXPERIENCE_5_BULLET_POINT_5 =
       "I engineered a Hardened Container Environment using rootless Podman/Docker, implementing "
       "CIS-compliant security policies and automated off-site backup strategies, ensuring 99.6% "
@@ -184,7 +184,7 @@ class StringConst {
       "first two quarters.";
 
   /// VW AI Patent Search (working student)
-  static const String EXPERIENCE_4_TIME = "Dec 2024 - Aug 2025";
+  static const String EXPERIENCE_4_TIME = "Dec 2024 - Aug 2025 (project completed)";
   static const String EXPERIENCE_4_TITLE =
       "Working Student: Full Stack Developer & Solution Architect - AI Patent Search Tool";
   static const String EXPERIENCE_4_URL = "";
@@ -209,7 +209,7 @@ class StringConst {
       "barriers for future iterations.";
 
   /// Section 1
-  static const String EXPERIENCE_3_TIME = "Mar 2023 - Mar 2024";
+  static const String EXPERIENCE_3_TIME = "Mar 2023 - Nov 2024";
   static const String EXPERIENCE_3_TITLE = "Technical Lead - Web3 Environmental Platform (Utopia-Community GbR)";
   static const String EXPERIENCE_3_URL = "";
   static const String EXPERIENCE_3_SUBTITLE =
@@ -226,7 +226,7 @@ class StringConst {
       "I showcased the prototype at the KUER.NRW Green Entrepreneurship Fair in Gelsenkirchen. ";
 
   /// Section 2
-  static const String EXPERIENCE_2_TIME = "Dec 2022 - Dec 2023";
+  static const String EXPERIENCE_2_TIME = "Dec 2022 - Nov 2023 (part-time)";
   static const String EXPERIENCE_2_TITLE =
       "Student Research Assistant - Institute for Robotics Research";
   static const String EXPERIENCE_2_URL = "";
@@ -245,7 +245,7 @@ class StringConst {
       "saves it as training data.";
 
   /// Multiplayer Card Game (co-founder)
-  static const String EXPERIENCE_GAME_TIME = "Nov 2019 - May 2022";
+  static const String EXPERIENCE_GAME_TIME = "Nov 2019 - Nov 2022";
   static const String EXPERIENCE_GAME_TITLE = "Co-Founder & Lead Developer - Multiplayer Card Game";
   static const String EXPERIENCE_GAME_URL = "";
   static const String EXPERIENCE_GAME_SUBTITLE =

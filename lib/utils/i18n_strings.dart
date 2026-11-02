@@ -264,7 +264,7 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
   'experience.academic':     {'en': 'Academic Career',     'de': 'Akademische Laufbahn'},
 
   // Freelance DevSecOps (workData index 0)
-  'experience.5.time':  {'en': 'Oct 2024 - Present',                          'de': 'Okt. 2024 – Heute'},
+  'experience.5.time':  {'en': 'Sep 2025 - Present',                          'de': 'Sep. 2025 – Heute'},
   'experience.5.title': {'en': 'Platform Engineer & Software Architect (Freelance)','de': 'Platform Engineer & Software-Architekt (Freelance)'},
   'experience.5.subtitle': {
     'en': 'Self-Employed, Bochum, Germany. I architect production-grade Kubernetes infrastructure, '
@@ -299,10 +299,10 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
   'experience.5.bullet_4': {
     'en': 'I developed an LLM-powered automation service (FastAPI, RAG) for intent-based email '
         'processing; increased throughput by 80% while maintaining a 95% accuracy rate, saving an '
-        'estimated 8 man-hours per week in manual triage.',
+        'estimated 4 working hours per week for each caterer using it.',
     'de': 'Ich habe einen LLM-gestützten Automatisierungsdienst (FastAPI, RAG) für intent-basierte '
         'E-Mail-Verarbeitung entwickelt – mit 80 % höherem Durchsatz bei gleichbleibender Genauigkeit '
-        'von 95 % und einer Ersparnis von rund 8 Personenstunden pro Woche im manuellen Triage-Prozess.',
+        'von 95 % und einer geschätzten Ersparnis von rund 4 Arbeitsstunden pro Woche je nutzendem Caterer im manuellen Triage-Prozess.',
   },
   'experience.5.bullet_5': {
     'en': 'I engineered a Hardened Container Environment using rootless Podman/Docker, implementing '
@@ -322,7 +322,7 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
   },
 
   // VW AI Patent Search (workData index 1)
-  'experience.4.time': {'en': 'Dec 2024 - Aug 2025', 'de': 'Dez. 2024 – Aug. 2025'},
+  'experience.4.time': {'en': 'Dec 2024 - Aug 2025 (project completed)', 'de': 'Dez. 2024 – Aug. 2025 (Projekt abgeschlossen)'},
   'experience.4.title': {
     'en': 'Working Student: Full Stack Developer & Solution Architect - AI Patent Search Tool',
     'de': 'Werkstudent: Full-Stack-Entwickler & Solution Architect – KI-Patentrecherche-Tool',
@@ -368,7 +368,7 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
   },
 
   // Web3 Environmental Platform (workData index 2)
-  'experience.3.time':  {'en': 'Mar 2023 - Mar 2024', 'de': 'Mär. 2023 – Mär. 2024'},
+  'experience.3.time':  {'en': 'Mar 2023 - Nov 2024', 'de': 'März 2023 – Nov. 2024'},
   'experience.3.title': {
     'en': 'Technical Lead - Web3 Environmental Platform (Utopia-Community GbR)',
     'de': 'Technical Lead – Web3-Plattform für Umweltschutz (Utopia-Community GbR)',
@@ -399,7 +399,7 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
   },
 
   // Robotics Research (workData index 3)
-  'experience.2.time':  {'en': 'Dec 2022 - Dec 2023', 'de': 'Dez. 2022 – Dez. 2023'},
+  'experience.2.time':  {'en': 'Dec 2022 - Nov 2023 (part-time)', 'de': 'Dez. 2022 – Nov. 2023 (Teilzeit)'},
   'experience.2.title': {
     'en': 'Student Research Assistant - Institute for Robotics Research',
     'de': 'Studentische Hilfskraft – Institut für Roboterforschung',
@@ -432,7 +432,7 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
   },
 
   // Multiplayer Card Game (workData index 4)
-  'experience.game.time': {'en': 'Nov 2019 - May 2022', 'de': 'Nov. 2019 – Mai 2022'},
+  'experience.game.time': {'en': 'Nov 2019 - Nov 2022', 'de': 'Nov. 2019 – Nov. 2022'},
   'experience.game.title': {
     'en': 'Co-Founder & Lead Developer - Multiplayer Card Game',
     'de': 'Mitgründer & Lead Developer – Multiplayer-Kartenspiel',
