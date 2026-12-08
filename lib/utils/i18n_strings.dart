@@ -61,7 +61,7 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
   'home.hi':                 {'en': 'Hi,',                                 'de': 'Hallo,'},
   'home.dev_intro':          {'en': "I'm Burak.",                          'de': 'ich bin Burak.'},
   'home.dev_title':          {'en': 'Platform Engineer\n& Software Architect.', 'de': 'Platform Engineer\n& Software-Architekt.'},
-  'home.dev_desc':           {'en': 'Kubernetes / GitOps / Terraform / GitLab CI', 'de': 'Kubernetes / GitOps / Terraform / GitLab CI'},
+  'home.dev_desc':           {'en': 'DevOps / DevSecOps / Cloud / SRE / Kubernetes', 'de': 'DevOps / DevSecOps / Cloud / SRE / Kubernetes'},
   'home.see_my_work':        {'en': 'See my work',                          'de': 'Projekte ansehen'},
   'home.crafted':            {'en': 'Crafted with love.',                   'de': 'Mit Liebe gebaut.'},
   // Closing line shown after the home page's project cascade. The
@@ -148,8 +148,8 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
             "a side-scroller game or an AI training data generator. Outside of work, I find fulfillment "
             "in playing the piano, calisthenics, hiking, juggling, and exploring new topics.\n\n"
             "Professionally, I work as a Platform Engineer and Software Architect with more than "
-            "three years of experience delivering production-grade DevSecOps environments and AI-driven "
-            "automation. I reduced environment provisioning time by 95% on one project and architected "
+            "three years of experience in DevOps, DevSecOps, cloud engineering and SRE-style operations, delivering "
+            "production-grade Kubernetes environments and AI-driven automation. I reduced environment provisioning time by 95% on one project and architected "
             "a sovereign cloud infrastructure for a 700+ unit real estate portfolio. I love owning the "
             "full product lifecycle, from Enterprise Architect modeling all the way to GitOps-based "
             "deployment.\n\n"
@@ -157,7 +157,8 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
             "approach to platform engineering: bridging deep technical execution (Kubernetes, Terraform, "
             "Argo CD, FastAPI, RAG) and stakeholder alignment through cognitive usability analysis. I "
             "currently lead cross-functional teams and DevSecOps transformations for multiple clients "
-            "across Germany, focusing on Architecture-as-Code and scalable AI integration.",
+            "across Germany, focusing on Architecture-as-Code and scalable AI integration. "
+            "I am ready for the security clearance SÜ2 (not yet held).",
     'de':
         "Ich habe zwei Studiengänge abgeschlossen: den B.Sc. Wirtschaftsingenieurwesen an der TU "
             "Dortmund (2024) und den B.Sc. Psychologie an der IU Internationalen Hochschule (2026). Die "
@@ -169,7 +170,8 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
             "oder ein Generator für KI-Trainingsdaten. Neben dem Beruf finde ich Ausgleich beim "
             "Klavierspielen, Calisthenics, Wandern, Jonglieren und beim Erschließen neuer Themen.\n\n"
             "Beruflich arbeite ich als Platform Engineer und Software-Architekt mit über drei Jahren "
-            "Erfahrung im Aufbau produktionsreifer DevSecOps-Umgebungen und KI-gestützter Automatisierung. "
+            "Erfahrung in DevOps, DevSecOps, Cloud Engineering und SRE-nahem Betrieb – im Aufbau produktionsreifer "
+            "Kubernetes-Umgebungen und KI-gestützter Automatisierung. "
             "In einem Projekt habe ich die Bereitstellungszeit für Umgebungen um 95 % reduziert und für "
             "ein Immobilienportfolio mit mehr als 700 Einheiten eine souveräne Cloud-Infrastruktur "
             "konzipiert. Ich übernehme gerne Verantwortung für den gesamten Produktlebenszyklus – von der "
@@ -179,7 +181,8 @@ const Map<String, Map<String, String>> _strings = <String, Map<String, String>>{
             "(Kubernetes, Terraform, Argo CD, FastAPI, RAG) mit Stakeholder-Abstimmung durch kognitive "
             "Usability-Analysen. Aktuell leite ich cross-funktionale Teams und DevSecOps-Transformationen "
             "für mehrere Kunden in ganz Deutschland, mit Fokus auf Architecture-as-Code und skalierbare "
-            "KI-Integration.",
+            "KI-Integration. "
+            "Ich bin bereit für die Sicherheitsüberprüfung SÜ2 (noch nicht vorhanden).",
   },
 
   'about.technology.label':   {'en': 'Technology', 'de': 'Technologie'},

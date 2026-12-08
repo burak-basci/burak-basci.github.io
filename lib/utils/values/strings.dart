@@ -54,7 +54,7 @@ class StringConst {
   static const String HI = "Hi,";
   static const String DEV_INTRO = "I'm Burak.";
   static const String DEV_TITLE = "Platform Engineer\n& Software Architect.";
-  static const String DEV_DESC = "Kubernetes / GitOps / Terraform / GitLab CI";
+  static const String DEV_DESC = "DevOps / DevSecOps / Cloud / SRE / Kubernetes";
   static const String SEE_MY_WORK = "See my work";
   static const String SCROLL_DOWN = "Scroll Down";
   static const String CRAFTED_WITH_LOVE = "Crafted with love.";
@@ -104,8 +104,8 @@ class StringConst {
       "a side-scroller game or an AI training data generator. Outside of work, I find fulfillment "
       "in playing the piano, calisthenics, hiking, juggling, and exploring new topics.\n\n"
       "Professionally, I work as a Platform Engineer and Software Architect with more than "
-      "three years of experience delivering production-grade DevSecOps environments and AI-driven "
-      "automation. I reduced environment provisioning time by 95% on one project and architected "
+      "three years of experience in DevOps, DevSecOps, cloud engineering and SRE-style operations, delivering "
+      "production-grade Kubernetes environments and AI-driven automation. I reduced environment provisioning time by 95% on one project and architected "
       "a sovereign cloud infrastructure for a 700+ unit real estate portfolio. I love owning the "
       "full product lifecycle, from Enterprise Architect modeling all the way to GitOps-based "
       "deployment.\n\n"
@@ -113,7 +113,8 @@ class StringConst {
       "approach to platform engineering: bridging deep technical execution (Kubernetes, Terraform, "
       "Argo CD, FastAPI, RAG) and stakeholder alignment through cognitive usability analysis. I "
       "currently lead cross-functional teams and DevSecOps transformations for multiple clients "
-      "across Germany, focusing on Architecture-as-Code and scalable AI integration.";
+      "across Germany, focusing on Architecture-as-Code and scalable AI integration. "
+      "I am ready for the security clearance SÜ2 (not yet held).";
 
   /// Section 2
   static const String ABOUT_DEV_TECHNOLOGY = "Technology";
